@@ -1,0 +1,13 @@
+{
+  "name": "ani-cli-local-web",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Local web UI for ani-cli",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "sql.js": "^1.14.1"
+  }
+}
